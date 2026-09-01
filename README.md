@@ -23,7 +23,7 @@ I'm the founder of **[KinderManage](https://kindermanage.com)** — a SaaS platf
 ## 📚 Education
 
 - CodersLab — Python Web Developer (Django)  
-- University of Białystok — Computer Science (expected: 2026)
+- University of Białystok — Computer Science
 
 ---
 
@@ -31,17 +31,16 @@ I'm the founder of **[KinderManage](https://kindermanage.com)** — a SaaS platf
 
 ### Kindergarten Management System (Django)
 A full backend web application supporting administrators, teachers, and parents.  
-**Tech:** Django, PostgreSQL, JavaScript  
-**Repo:** https://github.com/DawidSzoka1/KindergartenDjangoDev
+**Tech:** Django, PostgreSQL  
 
 ### Chess Web Application (Spring & Java)
 Online chess platform with multiplayer support (work in progress).  
 **Tech:** Spring, Java, WebSockets, PostgreSQL  
 **Repo:** https://github.com/DawidSzoka1/ChessJavaSpring
 
-### Mobile App — Android (Jetpack Compose) + Django Backend *(Work in Progress)*
-A modern mobile application built using **Jetpack Compose** on Android, powered by a **Django REST API** backend.  
-**Tech:** Jetpack Compose, Kotlin, Django REST Framework, PostgreSQL  
+### Mobile App — for kindergaten Managment System*
+A modern mobile application built using **REACT NATIVE** powered by a **Django REST API** backend.  
+**Tech:** React native  
 **Repo:** Coming soon
 
 ---
