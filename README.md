@@ -5,6 +5,12 @@ Currently improving my skills in **Python** and planning to pursue a **Master’
 
 ---
 
+## 🌱 Founder — KinderManage
+
+I'm the founder of **[KinderManage](https://kindermanage.com)** — a SaaS platform for preschools and childcare centers, covering attendance, meals, billing, and parent communication in one place instead of spreadsheets and paper binders. Built with Django REST Framework on the backend and React / React Native across web and mobile.
+
+---
+
 ## 🚀 Skills
 
 **Languages:** Python · Java   
